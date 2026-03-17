@@ -1,0 +1,154 @@
+# 🖱️ Virtual Mouse using Hand Gestures (AI + Computer Vision)
+
+Control your computer using hand gestures in real-time using a webcam.
+This project uses **MediaPipe + OpenCV + PyAutoGUI** to create a smooth, responsive virtual mouse system.
+
+---
+
+## 🚀 Features
+
+* 🎯 **Cursor Control** — Move mouse using index finger (velocity-based, mouse-like behavior)
+* 👆 **Left Click** — Pinch (Index + Thumb)
+* 🔄 **Alt + Tab Switch** — Pinch (Ring + Thumb) with 4-second hold
+* ⚡ **Acceleration-based Movement** — Fast motion → large cursor movement
+* 🎥 **Real-time Hand Tracking** — Using MediaPipe
+* 🟢 **Visual Feedback** — Hand landmarks shown on screen
+
+---
+
+## 🧠 Tech Stack
+
+* Python
+* OpenCV
+* MediaPipe
+* NumPy
+* PyAutoGUI
+
+---
+
+## 📁 Project Structure
+
+```
+virtual-mouse-ai/
+│
+├── docschunk.py
+├── hand_landmarker.task
+├── requirements.txt
+├── .gitignore
+```
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/your-username/virtual-mouse-ai.git
+cd virtual-mouse-ai
+```
+
+---
+
+### 2. Create virtual environment
+
+```
+python -m venv venv
+```
+
+Activate:
+
+**Windows (PowerShell):**
+
+```
+.\venv\Scripts\Activate.ps1
+```
+
+---
+
+### 3. Install dependencies
+
+```
+pip install -r requirements.txt
+```
+
+---
+
+### 4. Download MediaPipe Model
+
+Download:
+
+```
+hand_landmarker.task
+```
+
+Place it in the project root folder.
+
+---
+
+### 5. Run the project
+
+```
+python docschunk.py
+```
+
+---
+
+## 🎮 Controls
+
+| Gesture             | Action                    |
+| ------------------- | ------------------------- |
+| Index finger move   | Cursor movement           |
+| Index + Thumb pinch | Left click                |
+| Ring + Thumb pinch  | Alt + Tab (window switch) |
+
+---
+
+## 🛑 Exit / Safety
+
+* Press **ESC** → Exit program
+* Press **Ctrl + C** → Stop from terminal
+* Move mouse to **top-left corner** (failsafe)
+
+---
+
+## ⚡ Performance Notes
+
+* Works best in **good lighting**
+* Keep background **clean**
+* Webcam FPS affects responsiveness
+
+---
+
+## 🔧 Future Improvements
+
+* Right click gesture
+* Scroll using finger motion
+* Drag & drop support
+* Multi-hand gestures
+* GUI overlay
+
+---
+
+## 📸 Demo (optional)
+
+*Add screenshots or GIFs here*
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork, improve, and submit pull requests.
+
+---
+
+## 📜 License
+
+MIT License
+
+---
+
+## 🙌 Acknowledgements
+
+* Google MediaPipe
+* OpenCV Community
